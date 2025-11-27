@@ -16,15 +16,15 @@
 
 ---
 
-## 🎓 Education & Credentials
+##  Education & Credentials
 
 <div align="center">
 
 | Institution | Focus | Status |
 |-------------|-------|---------|
-| **🏫 21 School** | DevOps Engineering | 🟢 **Active** |
-| **🎓 RUDN University** | Fundamental IT & Informatics | 🟢 **Active** |
-| **🤖 Цифрум** | AI & Machine Learning with Python | 🟢 **Active** |
+| ** 21 School** | DevOps Engineering | **Active** |
+| ** RUDN University** | Fundamental IT & Informatics | **Active** |
+| ** Цифрум** | AI & Machine Learning with Python | **Active** |
 
 </div>
 
@@ -37,7 +37,7 @@
 
 ---
 
-## 🛠️ Technical Arsenal
+## Technical Arsenal
 
 ### **Core Competencies**
 ```python
@@ -60,41 +60,41 @@
 
 ---
 
-## 💼 Production-Grade Projects
+##  Production-Grade Projects
 
-### 🚀 [Linux Monitoring v2.0](https://github.com/erfanhosseinabadi/LinuxMonitoring_v2.0)
+###  [Linux Monitoring v2.0](https://github.com/erfanhosseinabadi/LinuxMonitoring_v2.0)
 **Enterprise Monitoring Stack**
-- 🔍 **Prometheus + Grafana** - Full-stack monitoring implementation
-- 📊 **Real-time Metrics** - System performance & resource tracking
-- ⚡ **Custom Dashboards** - Business intelligence visualization
-- 🔔 **Alerting Systems** - Proactive incident management
-- 🛠️ **Performance Analytics** - Optimization insights
+-  **Prometheus + Grafana** - Full-stack monitoring implementation
+-  **Real-time Metrics** - System performance & resource tracking
+-  **Custom Dashboards** - Business intelligence visualization
+-  **Alerting Systems** - Proactive incident management
+-  **Performance Analytics** - Optimization insights
 
-### 🌐 [Linux Network](https://github.com/erfanhosseinabadi/Linux_Network)  
+###  [Linux Network](https://github.com/erfanhosseinabadi/Linux_Network)  
 **Infrastructure Networking**
-- 🔗 **Multi-Machine Routing** - Complex network topologies
-- 🛡️ **Security Hardening** - iptables firewall configurations
-- 🌍 **Service Deployment** - DHCP, DNS, NAT services
-- 📈 **Performance Testing** - iperf3 network benchmarking
-- 🔄 **Traffic Management** - Port forwarding & load balancing
+-  **Multi-Machine Routing** - Complex network topologies
+-  **Security Hardening** - iptables firewall configurations
+-  **Service Deployment** - DHCP, DNS, NAT services
+-  **Performance Testing** - iperf3 network benchmarking
+-  **Traffic Management** - Port forwarding & load balancing
 
-### ⚡ [Linux Monitoring v1.0](https://github.com/erfanhosseinabadi/LinuxMonitoring_v1.0)
+###  [Linux Monitoring v1.0](https://github.com/erfanhosseinabadi/LinuxMonitoring_v1.0)
 **System Intelligence Platform**
-- 📋 **Comprehensive Diagnostics** - Full system health checks
-- 🤖 **Automation Scripts** - Bash scripting excellence
-- 📈 **Resource Analytics** - Utilization tracking & reporting
-- 🎯 **Custom Tooling** - Purpose-built administration tools
+-  **Comprehensive Diagnostics** - Full system health checks
+-  **Automation Scripts** - Bash scripting excellence
+-  **Resource Analytics** - Utilization tracking & reporting
+-  **Custom Tooling** - Purpose-built administration tools
 
-### 🔧 [UNIX/Linux Operating Systems](https://github.com/erfanhosseinabadi/UNIX_Linux_operating_systems)
+###  [UNIX/Linux Operating Systems](https://github.com/erfanhosseinabadi/UNIX_Linux_operating_systems)
 **Linux Administration Mastery**
-- 🖥️ **System Deployment** - OS installation & configuration
-- 👥 **User Management** - Security & access control
-- ⚙️ **Service Administration** - SSHD, cron, time services
-- 🛠️ **Utility Expertise** - top, htop, fdisk, df, du mastery
+-  **System Deployment** - OS installation & configuration
+-  **User Management** - Security & access control
+-  **Service Administration** - SSHD, cron, time services
+-  **Utility Expertise** - top, htop, fdisk, df, du mastery
 
 ---
 
-## 📈 GitHub Analytics
+##  GitHub Analytics
 
 <div align="center">
 
@@ -103,7 +103,7 @@
 
 ---
 
-## 🎯 Career Focus
+##  Career Focus
 
 ### **Current Learning Trajectory**
 - **DevOps Engineering** - Containerization, CI/CD, Cloud platforms
@@ -115,7 +115,7 @@
 
 ---
 
-## 📞 Let's Connect
+##  Let's Connect
 
 <div align="center">
 
@@ -132,7 +132,7 @@
 
 ### **"Code doesn't lie. Check the repositories."**
 
-⭐ **Exploring opportunities in, Linux administration DevOps, SRE, and Infrastructure roles** ⭐
+ **Exploring opportunities in, Linux administration DevOps, SRE, and Infrastructure roles** 
 
 </div>
 ```
