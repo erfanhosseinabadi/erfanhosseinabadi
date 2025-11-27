@@ -22,9 +22,9 @@
 
 | Institution | Focus | Status |
 |-------------|-------|---------|
-| ** 21 School** | DevOps Engineering | **Active** |
-| ** RUDN University** | Fundamental IT & Informatics | **Active** |
-| ** Цифрум** | AI & Machine Learning with Python | **Active** |
+| **21 School** | DevOps Engineering | **Active** |
+| **RUDN University** | Fundamental IT & Informatics | **Active** |
+| **Цифрум** | AI & Machine Learning with Python | **Active** |
 
 </div>
 
